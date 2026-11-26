@@ -87,7 +87,7 @@ export default function Portfolio() {
             <div className="card-inner">
               <div className="card-face card-front">
                 <div className="card-top"><span>DEVELOPER ID</span><span>2027</span></div>
-                <div className="card-photo"><Image src="/images/profile.jpg" alt="" fill sizes="180px" /></div>
+                <div className="card-photo"><Image src="/images/profile-card.jpg" alt="Paturu Gajapathi" fill sizes="180px" /></div>
                 <div><h3>Paturu Gajapathi</h3><p>Computer Science and Engineering</p></div>
                 <div className="barcode" aria-hidden="true" /><span className="flip-cue"><RotateCcw size={13} /> Tap to flip</span>
               </div>

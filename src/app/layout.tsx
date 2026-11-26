@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Paturu Gajapathi — Developer Portfolio",
     description: "AI, Machine Learning, and Web Development portfolio.",
-    images: ["/images/profile.jpg"],
+    images: ["/images/hero.png"],
   },
 };
 

@@ -17,7 +17,7 @@ export default function HeroMedia() {
       {videoAvailable ? (
         <video className="portrait" src="/hero/intro.mp4" autoPlay muted loop playsInline aria-label="Introduction video" />
       ) : (
-        <Image src="/images/profile.jpg" alt="Paturu Gajapathi" fill priority sizes="(max-width: 760px) 82vw, 42vw" className="portrait" />
+        <Image src="/images/hero.png" alt="Paturu Gajapathi" fill priority sizes="(max-width: 760px) 82vw, 42vw" className="portrait" />
       )}
       <span className="portrait-label label-top">AI / ML</span>
       <span className="portrait-label label-bottom">WEB DEV</span>
